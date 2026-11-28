@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Vap0r
-- 👀 I’m interested in technology, mainly computers and software
-- 🌱 I use arch btw
+- 👀 I’m interested in gaming and technology (mainly computers and software)
+- 🌱 I use ryzentosh btw
 - 📫 How to reach me - you can't
 - 😄 Pronouns: he/him
-- ⚡ Fun fact: no fun fact
+- ⚡ Fun fact: [a really fun fact indeed](https://ko-fi.com/vap0r_)
